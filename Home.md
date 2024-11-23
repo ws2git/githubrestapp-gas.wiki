@@ -16,5 +16,3 @@ With GitHubRestApp, you can save time and simplify your code. Our library offers
 + Interaction with issues and pull requests
 + Handling webhooks
 + Authentication and authorization
-
-Translated with DeepL.com (free version)
